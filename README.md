@@ -17,7 +17,7 @@ JavaScript (JSX), React 18.3.1, React DOM 18.3.1, Vite 6.3.5, @vitejs/plugin-rea
 
 ## Como executar
 ```bash
-git clone https://github.com/[SEU_USUARIO]/dashboardRickAndMorty.git
+git clone https://github.com/Zaerku/dashboardRickAndMorty.git
 cd dashboardRickAndMorty
 npm install
 npm run dev
